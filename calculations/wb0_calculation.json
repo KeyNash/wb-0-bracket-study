@@ -1,0 +1,175 @@
+{
+  "status": "educational screening only - not for fabrication or installation",
+  "analysis_basis": "No governing design standard selected; elementary elastic mechanics only, not a code design.",
+  "inputs": {
+    "gravity_m_s2": 9.80665,
+    "mass_kg": 15.0,
+    "load_factor": 2.0,
+    "load_factor_interpretation": "multiplier on assumed service gravity load only",
+    "wall_datum_projection_mm": 180.0,
+    "isolated_arm_span_mm": 172.0,
+    "vertical_fastener_row_spacing_m": 0.11,
+    "material_basis": "NIST typical wrought 6061-T6/T651 reference values; not guaranteed minima or allowables",
+    "typical_6061_T6_yield_mpa": 276.0,
+    "typical_6061_T6_modulus_mpa": 68900.0
+  },
+  "loads": {
+    "service_gravity_load_n": 147.1,
+    "factored_gravity_load_n": 294.2,
+    "service_moment_at_wall_datum_nm": 26.478,
+    "factored_moment_at_wall_datum_nm": 52.956,
+    "factored_arm_root_moment_at_x8_nm": 50.602
+  },
+  "isolated_arm_elastic_screen": {
+    "idealization": "Unreinforced 100 x 8 mm cantilever fixed at X=8 mm; gusset stiffness and joint behavior omitted.",
+    "second_moment_mm4": 4266.67,
+    "section_modulus_mm3": 1066.67,
+    "factored_root_bending_stress_mpa": 47.44,
+    "average_shear_stress_mpa": 0.368,
+    "maximum_rectangular_beam_shear_stress_mpa": 0.552,
+    "combined_von_mises_screen_mpa": 47.449,
+    "typical_yield_to_screen_stress_ratio": 5.817,
+    "ratio_is_not_a_design_factor_or_reserve": true,
+    "service_tip_deflection_mm": 0.849,
+    "factored_elastic_tip_deflection_mm": 1.697,
+    "deflection_acceptance_limit": "not specified; no pass/fail conclusion"
+  },
+  "equipment_hole_net_section_screens": [
+    {
+      "x_mm": 118.0,
+      "net_width_mm_ignoring_stress_concentration": 87.0,
+      "second_moment_mm4": 3712.0,
+      "section_modulus_mm3": 928.0,
+      "factored_bending_moment_nm": 18.24,
+      "nominal_net_section_bending_stress_mpa": 19.656
+    },
+    {
+      "x_mm": 168.0,
+      "net_width_mm_ignoring_stress_concentration": 87.0,
+      "second_moment_mm4": 3712.0,
+      "section_modulus_mm3": 928.0,
+      "factored_bending_moment_nm": 3.53,
+      "nominal_net_section_bending_stress_mpa": 3.804
+    }
+  ],
+  "geometric_edge_margins_mm_not_capacity_checks": {
+    "wall_hole_minimum_side_edge_mm": 10.5,
+    "wall_hole_minimum_vertical_edge_mm": 20.5,
+    "wall_hole_vertical_row_spacing_mm": 110.0,
+    "equipment_hole_side_edge_mm": 21.75,
+    "equipment_hole_tip_edge_mm": 8.75,
+    "equipment_hole_root_edge_mm": 106.75
+  },
+  "idealized_wall_fastener_demands": {
+    "model": "rigid symmetric plate; equal sharing at the assumed four-point pattern",
+    "row_couple_n": 481.42,
+    "upper_fastener_tension_demand_each_n": 240.71,
+    "direct_vertical_shear_demand_each_n": 73.55,
+    "capacity_status": "out of scope; no anchor, fastener grade/product, wall substrate, or installation definition"
+  },
+  "failure_mode_register": [
+    {
+      "mode": "isolated arm gross-section elastic bending and shear",
+      "status": "screened by beam idealization only; no capacity approval",
+      "remaining_inputs": [
+        "certified product-form properties",
+        "validated boundary/load path",
+        "allowable deflection criterion"
+      ]
+    },
+    {
+      "mode": "equipment-hole net-section nominal bending",
+      "status": "screened at hole stations without notch factor; local strength not established",
+      "remaining_inputs": [
+        "local stress concentration analysis",
+        "actual interface/contact loads",
+        "certified material properties"
+      ]
+    },
+    {
+      "mode": "backplate bending, prying, and local deformation",
+      "status": "not checked; wall/anchor restraint and contact unavailable",
+      "remaining_inputs": [
+        "anchor layout and stiffness",
+        "wall/contact conditions",
+        "plate/washer details",
+        "design basis"
+      ]
+    },
+    {
+      "mode": "gusset yielding, buckling, and load transfer",
+      "status": "not checked; load sharing and manufactured continuity are not established",
+      "remaining_inputs": [
+        "validated gusset load path",
+        "local radii and geometry",
+        "material minimums",
+        "process/joint details"
+      ]
+    },
+    {
+      "mode": "M8 fastener/anchor tension, shear, interaction, pull-out, and breakout",
+      "status": "demand only; product, substrate, embedment, and installation absent",
+      "remaining_inputs": [
+        "anchor/fastener manufacturer and grade",
+        "wall substrate",
+        "embedment and edge distances",
+        "installation specification"
+      ]
+    },
+    {
+      "mode": "wall-hole bearing, tear-out, and block failure",
+      "status": "not checked; no applicable standard or certified properties selected",
+      "remaining_inputs": [
+        "selected design standard",
+        "certified plate properties",
+        "fastener bearing/contact geometry",
+        "load distribution"
+      ]
+    },
+    {
+      "mode": "M6 equipment-interface bearing, slip, and fastener failure",
+      "status": "not checked; mating interface and load distribution absent",
+      "remaining_inputs": [
+        "mating equipment drawing",
+        "fastener grade and engagement",
+        "contact/friction conditions",
+        "interface load distribution"
+      ]
+    },
+    {
+      "mode": "fatigue, impact, vibration, lateral, or eccentric load",
+      "status": "out of scope; load spectrum not defined",
+      "remaining_inputs": [
+        "load spectrum and duty cycle",
+        "environment",
+        "design life",
+        "selected fatigue method"
+      ]
+    },
+    {
+      "mode": "serviceability",
+      "status": "elastic estimate reported; acceptance limit not specified",
+      "remaining_inputs": [
+        "deflection/rotation limit",
+        "supported equipment tolerance",
+        "actual stiffness and support conditions"
+      ]
+    },
+    {
+      "mode": "manufacturing defects/material variability",
+      "status": "not checked; no certified material or inspection plan",
+      "remaining_inputs": [
+        "purchase specification and mill certificate",
+        "manufacturing tolerances",
+        "inspection/acceptance plan"
+      ]
+    }
+  ],
+  "limitations": [
+    "Typical handbook properties are not guaranteed minima or a material certificate.",
+    "The factor 2.0 is not a material factor or code load factor.",
+    "The isolated arm calculation omits gusset stiffness and is not asserted conservative for the fused structure.",
+    "No design standard, design allowable, code compliance, or certified capacity is claimed.",
+    "Wall, anchor, interface, fatigue, stress-concentration, fabrication, and physical-test capacities are unverified."
+  ]
+}

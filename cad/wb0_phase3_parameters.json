@@ -1,0 +1,47 @@
+{
+  "units": "mm",
+  "backplate_thickness": 8.0,
+  "backplate_width": 100.0,
+  "backplate_height": 160.0,
+  "arm_projection_from_wall_datum": 180.0,
+  "arm_width": 100.0,
+  "arm_thickness": 8.0,
+  "arm_z_bottom": 72.0,
+  "gusset_thickness_y": 8.0,
+  "gusset_y_centres": [
+    -15.0,
+    15.0
+  ],
+  "gusset_vertices_xz": [
+    [
+      8.0,
+      16.0
+    ],
+    [
+      160.0,
+      72.0
+    ],
+    [
+      8.0,
+      72.0
+    ]
+  ],
+  "wall_hole_diameter": 9.0,
+  "wall_hole_y_centres": [
+    -35.0,
+    35.0
+  ],
+  "wall_hole_z_centres": [
+    25.0,
+    135.0
+  ],
+  "equipment_hole_diameter": 6.5,
+  "equipment_hole_x_centres": [
+    118.0,
+    168.0
+  ],
+  "equipment_hole_y_centres": [
+    -25.0,
+    25.0
+  ]
+}

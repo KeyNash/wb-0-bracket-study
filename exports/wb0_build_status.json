@@ -1,0 +1,13 @@
+{
+  "status": "partial",
+  "freecad_native_build": "not available",
+  "calculation_report": "generated",
+  "geometry_report": "generated",
+  "step_export": "not generated",
+  "fcstd_document": "not generated",
+  "limitations": [
+    "FreeCAD Python module/runtime is unavailable.",
+    "Native shape validity and STEP reopening are unverified.",
+    "The design remains not approved for fabrication or installation."
+  ]
+}

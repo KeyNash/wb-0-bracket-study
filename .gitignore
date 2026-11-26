@@ -1,0 +1,11 @@
+# Local Python runtime and generated cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# FreeCAD automatic backup files
+*.FCBak
+
+# Temporary editor/OS files
+.DS_Store
+Thumbs.db

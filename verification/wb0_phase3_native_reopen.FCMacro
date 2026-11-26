@@ -1,0 +1,30 @@
+import json, os
+import FreeCAD as App
+fcstd=r"C:\Projects\WB-0\cad\WB0_ParametricAssembly.FCStd"
+out=r"C:\Projects\WB-0\verification\wb0_phase3_native_reopen.json"
+doc=App.openDocument(fcstd)
+doc.recompute()
+assemblies=[o for o in doc.Objects if o.TypeId=="Assembly::AssemblyObject"]
+bodies=[o for o in doc.Objects if o.TypeId=="PartDesign::Body"]
+links=[o for o in doc.Objects if o.TypeId=="App::Link" and getattr(o,"LinkedObject",None)]
+fixed=[o for o in doc.Objects if hasattr(o,"JointType") and str(o.JointType)=="Fixed"]
+grounded=[o for o in doc.Objects if hasattr(o,"ObjectToGround")]
+checks={}
+checks["one_assembly_object"]=len(assemblies)==1
+checks["four_component_bodies"]=len(bodies)==4
+checks["four_assembly_links"]=len(links)==4
+checks["three_fixed_joints"]=len(fixed)==3
+checks["grounded_backplate"]=len(grounded)==1 and grounded[0].ObjectToGround.Label=="Backplate"
+checks["feature_tree_present"]=sum(1 for o in doc.Objects if o.TypeId=="Sketcher::SketchObject")==6 and sum(1 for o in doc.Objects if o.TypeId=="PartDesign::Pad")==4 and sum(1 for o in doc.Objects if o.TypeId=="PartDesign::Pocket")==2
+component_shapes=[]
+for b in bodies:
+ s=b.Shape
+ component_shapes.append({"name":b.Label,"valid":s.isValid(),"solid_count":len(s.Solids),"volume_mm3":s.Volume})
+ checks["valid_"+b.Name]=s.isValid() and len(s.Solids)==1
+solve=assemblies[0].solve() if assemblies else None
+checks["assembly_solver_returns_zero"]=solve==0
+report={"status":"native_fcstd_reopen_checked","document":fcstd,"assembly_count":len(assemblies),"component_body_count":len(bodies),"link_count":len(links),"fixed_joint_count":len(fixed),"grounded_joint_count":len(grounded),"sketch_count":sum(1 for o in doc.Objects if o.TypeId=="Sketcher::SketchObject"),"pad_count":sum(1 for o in doc.Objects if o.TypeId=="PartDesign::Pad"),"pocket_count":sum(1 for o in doc.Objects if o.TypeId=="PartDesign::Pocket"),"components":component_shapes,"solver_return":str(solve),"checks":checks,"all_checks_passed":all(checks.values()),"scope":"Native document load and geometry structure only; not structural validation."}
+with open(out,"w",encoding="utf-8") as f: json.dump(report,f,indent=2)
+print(json.dumps(report,indent=2))
+if not all(checks.values()): raise RuntimeError("One or more FCStd reopen checks failed")
+App.closeDocument(doc.Name)

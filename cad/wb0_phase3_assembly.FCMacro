@@ -1,0 +1,1 @@
+exec(compile(open(r"C:\Projects\WB-0\cad\wb0_phase3_assembly.py", "rb").read(), r"C:\Projects\WB-0\cad\wb0_phase3_assembly.py", "exec"))

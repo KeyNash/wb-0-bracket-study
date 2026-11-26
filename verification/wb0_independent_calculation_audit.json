@@ -1,0 +1,337 @@
+{
+  "audit": "independent analytical reproduction; not certification",
+  "comparisons": [
+    {
+      "quantity": "service load N",
+      "independent": 147.09975,
+      "project": 147.1,
+      "difference": -0.0002499999999940883,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "study load N",
+      "independent": 294.1995,
+      "project": 294.2,
+      "difference": -0.0004999999999881766,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "study wall moment Nm",
+      "independent": 52.95591,
+      "project": 52.956,
+      "difference": -9.000000000014552e-05,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "study root moment Nm",
+      "independent": 50.602314,
+      "project": 50.602,
+      "difference": 0.0003140000000030341,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "arm I mm4",
+      "independent": 4266.666666666667,
+      "project": 4266.67,
+      "difference": -0.003333333333102928,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "arm S mm3",
+      "independent": 1066.6666666666667,
+      "project": 1066.67,
+      "difference": -0.0033333333333303017,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "arm bending MPa",
+      "independent": 47.439669374999994,
+      "project": 47.44,
+      "difference": -0.00033062500000369255,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "average shear MPa",
+      "independent": 0.367749375,
+      "project": 0.368,
+      "difference": -0.0002506250000000043,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "maximum shear MPa",
+      "independent": 0.5516240625,
+      "project": 0.552,
+      "difference": -0.00037593750000008974,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "service deflection mm",
+      "independent": 0.8487271279571842,
+      "project": 0.849,
+      "difference": -0.00027287204281578603,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "study deflection mm",
+      "independent": 1.6974542559143684,
+      "project": 1.697,
+      "difference": 0.0004542559143683178,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "project-formula combined stress MPa",
+      "independent": 47.449289749460945,
+      "project": 47.449,
+      "difference": 0.0002897494609470641,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "project-formula yield/stress ratio",
+      "independent": 5.816736171549028,
+      "project": 5.817,
+      "difference": -0.00026382845097217,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "hole x=118 nominal MPa",
+      "independent": 19.655570043103445,
+      "project": 19.656,
+      "difference": -0.00042995689655356273,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "hole x=168 nominal MPa",
+      "independent": 3.804303879310345,
+      "project": 3.804,
+      "difference": 0.00030387931034514537,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "fastener row couple N",
+      "independent": 481.4173636363637,
+      "project": 481.42,
+      "difference": -0.0026363636363271326,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "upper tension each N",
+      "independent": 240.70868181818184,
+      "project": 240.71,
+      "difference": -0.0013181818181635663,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "direct shear each N",
+      "independent": 73.549875,
+      "project": 73.55,
+      "difference": -0.00012499999999704414,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry wall_hole_minimum_side_edge_mm",
+      "independent": 10.5,
+      "project": 10.5,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry wall_hole_minimum_vertical_edge_mm",
+      "independent": 20.5,
+      "project": 20.5,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry wall_hole_vertical_row_spacing_mm",
+      "independent": 110.0,
+      "project": 110.0,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry equipment_hole_side_edge_mm",
+      "independent": 21.75,
+      "project": 21.75,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry equipment_hole_tip_edge_mm",
+      "independent": 8.75,
+      "project": 8.75,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    },
+    {
+      "quantity": "geometry equipment_hole_root_edge_mm",
+      "independent": 106.75,
+      "project": 106.75,
+      "difference": 0.0,
+      "tolerance": 0.005,
+      "matches_rounded_result": true
+    }
+  ],
+  "independent_results": {
+    "load": {
+      "service_N": 147.09975,
+      "study_N": 294.1995,
+      "rounded_g_9_81_study_N": 294.3
+    },
+    "moments": {
+      "service_wall_datum_Nm": 26.477955,
+      "study_wall_datum_Nm": 52.95591,
+      "study_arm_root_Nm": 50.602314,
+      "root_location_x_mm": 8.0,
+      "root_lever_mm": 172.0
+    },
+    "arm_section": {
+      "I_mm4": 4266.666666666667,
+      "S_mm3": 1066.6666666666667,
+      "area_mm2": 800.0,
+      "study_bending_MPa": 47.439669374999994,
+      "average_shear_MPa": 0.367749375,
+      "max_rectangular_shear_MPa": 0.5516240625,
+      "pointwise_max_von_mises_MPa": 47.439669374999994,
+      "yield_typical_to_screen_ratio": 5.817915757765545,
+      "service_deflection_mm": 0.8487271279571842,
+      "study_deflection_mm": 1.6974542559143684
+    },
+    "project_combined_stress_formula": {
+      "combined_MPa": 47.449289749460945,
+      "yield_over_combined": 5.816736171549028
+    },
+    "equipment_holes": [
+      {
+        "x_mm": 118.0,
+        "net_width_mm": 87.0,
+        "I_net_mm4": 3712.0,
+        "S_net_mm3": 928.0,
+        "moment_Nm": 18.240368999999998,
+        "nominal_bending_stress_MPa": 19.655570043103445
+      },
+      {
+        "x_mm": 168.0,
+        "net_width_mm": 87.0,
+        "I_net_mm4": 3712.0,
+        "S_net_mm3": 928.0,
+        "moment_Nm": 3.5303940000000003,
+        "nominal_bending_stress_MPa": 3.804303879310345
+      }
+    ],
+    "fastener_group": {
+      "row_couple_N": 481.4173636363637,
+      "upper_tension_each_N": 240.70868181818184,
+      "direct_shear_each_N": 73.549875,
+      "resultant_per_upper_fastener_N": 251.69476278850604
+    },
+    "sensitivity": {
+      "note": "Illustrative parametric perturbations only; not specified design ranges.",
+      "load_mass_kg": [
+        {
+          "mass_kg": 12.0,
+          "study_load_N": 235.3596,
+          "root_moment_Nm": 40.481851199999994,
+          "root_bending_stress_MPa": 37.9517355,
+          "study_tip_deflection_mm": 1.3579634047314948
+        },
+        {
+          "mass_kg": 15.0,
+          "study_load_N": 294.1995,
+          "root_moment_Nm": 50.602314,
+          "root_bending_stress_MPa": 47.439669374999994,
+          "study_tip_deflection_mm": 1.6974542559143684
+        },
+        {
+          "mass_kg": 18.0,
+          "study_load_N": 353.0394,
+          "root_moment_Nm": 60.7227768,
+          "root_bending_stress_MPa": 56.92760325,
+          "study_tip_deflection_mm": 2.0369451070972424
+        }
+      ],
+      "wall_projection_mm": [
+        {
+          "projection_mm": 150.0,
+          "root_span_mm": 142.0,
+          "wall_datum_moment_Nm": 44.129925,
+          "root_moment_Nm": 41.776329,
+          "root_bending_stress_MPa": 39.165308437499995,
+          "study_tip_deflection_mm": 0.9551636179653482
+        },
+        {
+          "projection_mm": 180.0,
+          "root_span_mm": 172.0,
+          "wall_datum_moment_Nm": 52.95591,
+          "root_moment_Nm": 50.602314,
+          "root_bending_stress_MPa": 47.439669374999994,
+          "study_tip_deflection_mm": 1.6974542559143684
+        },
+        {
+          "projection_mm": 210.0,
+          "root_span_mm": 202.0,
+          "wall_datum_moment_Nm": 61.781895,
+          "root_moment_Nm": 59.428298999999996,
+          "root_bending_stress_MPa": 55.71403031249999,
+          "study_tip_deflection_mm": 2.7495830828147674
+        }
+      ],
+      "arm_thickness_mm": [
+        {
+          "thickness_mm": 6.0,
+          "I_mm4": 1800.0,
+          "S_mm3": 600.0,
+          "root_bending_stress_MPa": 84.33718999999999,
+          "average_shear_MPa": 0.4903325,
+          "max_rectangular_shear_MPa": 0.7354987500000001,
+          "study_tip_deflection_mm": 4.023595273278503
+        },
+        {
+          "thickness_mm": 8.0,
+          "I_mm4": 4266.666666666667,
+          "S_mm3": 1066.6666666666667,
+          "root_bending_stress_MPa": 47.439669374999994,
+          "average_shear_MPa": 0.367749375,
+          "max_rectangular_shear_MPa": 0.5516240625000001,
+          "study_tip_deflection_mm": 1.6974542559143684
+        },
+        {
+          "thickness_mm": 10.0,
+          "I_mm4": 8333.333333333334,
+          "S_mm3": 1666.6666666666667,
+          "root_bending_stress_MPa": 30.3613884,
+          "average_shear_MPa": 0.2941995,
+          "max_rectangular_shear_MPa": 0.44129925000000003,
+          "study_tip_deflection_mm": 0.8690965790281566
+        }
+      ]
+    },
+    "interpretation": {
+      "critical_section": "For the isolated straight cantilever idealization, the arm root at X=8 mm has the largest nominal bending stress (47.44 MPa), exceeding the examined hole stations. This does not establish the critical location in the actual gusseted bracket; root/gusset/backplate junction and local discontinuities are unanalysed.",
+      "ratio": "276 MPa typical yield divided by the pointwise maximum elementary elastic screen stress (about 47.44 MPa) is about 5.82. This is only a ratio of an illustrative typical property to a simplified nominal elastic stress; it is not a design factor of safety, code utilization, certified reserve, or proof of safety.",
+      "fasteners": "Equal direct shear assumes a rigid symmetric plate and equal stiffness/contact. Moment couple assumes the 110 mm row spacing is the effective tension-compression lever arm and ignores prying, plate flexibility, anchor stiffness, clearances, wall contact, and nonlinear redistribution."
+    }
+  }
+}

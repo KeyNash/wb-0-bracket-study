@@ -1,0 +1,287 @@
+{
+  "status": "completed_geometry_validation",
+  "classification": "synthetic educational geometry study; not structural validation or manufacturing release",
+  "freecad_version": "1.1.4",
+  "coordinate_units": "mm",
+  "component_count": 4,
+  "components": [
+    {
+      "name": "backplate",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 125964.2479604741,
+      "bounding_box_mm": {
+        "xmin": -2.1760371282653093e-13,
+        "xmax": 8.000000000000036,
+        "ymin": -50.000000000000064,
+        "ymax": 50.00000000000009,
+        "zmin": -1.0835776720341528e-13,
+        "zmax": 160.00000000000026
+      }
+    },
+    {
+      "name": "arm",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 136538.1416830866,
+      "bounding_box_mm": {
+        "xmin": 8.0,
+        "xmax": 180.0,
+        "ymin": -50.0,
+        "ymax": 50.0,
+        "zmin": 72.0,
+        "zmax": 80.0
+      }
+    },
+    {
+      "name": "gusset_1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34048.00000000001,
+      "bounding_box_mm": {
+        "xmin": 8.000000000000002,
+        "xmax": 160.00000000000003,
+        "ymin": -19.00000000000004,
+        "ymax": -11.000000000000005,
+        "zmin": 16.0,
+        "zmax": 72.00000000000001
+      }
+    },
+    {
+      "name": "gusset_2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34048.0,
+      "bounding_box_mm": {
+        "xmin": 8.000000000000002,
+        "xmax": 160.00000000000003,
+        "ymin": 10.999999999999954,
+        "ymax": 18.99999999999999,
+        "zmin": 15.999999999999998,
+        "zmax": 72.00000000000001
+      }
+    }
+  ],
+  "assembly": {
+    "type": "FreeCAD Assembly workbench",
+    "grounded_component": "Backplate",
+    "fixed_joints": [
+      "Fixed arm to backplate",
+      "Fixed gusset 1 to backplate",
+      "Fixed gusset 2 to backplate"
+    ],
+    "solver_called": true,
+    "solver_return": "0",
+    "link_count": 4,
+    "placement_bases_mm": {
+      "Backplate": {
+        "base_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Support arm": {
+        "base_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Gusset 1": {
+        "base_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Gusset 2": {
+        "base_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "holes": {
+    "wall": {
+      "diameter_mm": 9.0,
+      "count": 4,
+      "centres_yz_mm": [
+        [
+          -35.0,
+          25.0
+        ],
+        [
+          -35.0,
+          135.0
+        ],
+        [
+          35.0,
+          25.0
+        ],
+        [
+          35.0,
+          135.0
+        ]
+      ]
+    },
+    "equipment": {
+      "diameter_mm": 6.5,
+      "count": 4,
+      "centres_xy_mm": [
+        [
+          118.0,
+          -25.0
+        ],
+        [
+          118.0,
+          25.0
+        ],
+        [
+          168.0,
+          -25.0
+        ],
+        [
+          168.0,
+          25.0
+        ]
+      ]
+    }
+  },
+  "component_pair_intersections": [
+    {
+      "pair": [
+        "backplate",
+        "arm"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    },
+    {
+      "pair": [
+        "backplate",
+        "gusset_1"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    },
+    {
+      "pair": [
+        "backplate",
+        "gusset_2"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    },
+    {
+      "pair": [
+        "arm",
+        "gusset_1"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    },
+    {
+      "pair": [
+        "arm",
+        "gusset_2"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    },
+    {
+      "pair": [
+        "gusset_1",
+        "gusset_2"
+      ],
+      "common_volume_mm3": 0.0,
+      "volumetric_interference": false
+    }
+  ],
+  "fused_geometry_check": {
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 330598.38964356086,
+    "purpose": "topology/connectedness check only; assembly STEP remains four separate solids"
+  },
+  "step_round_trip": {
+    "imported_document_object_count": 13,
+    "imported_single_solid_component_count": 4,
+    "solid_count": 4,
+    "summed_volume_mm3": 330598.38964359276,
+    "source_components_summed_volume_mm3": 330598.3896435607,
+    "relative_volume_error": 9.701324074173462e-14,
+    "valid_shapes": true,
+    "overall_bounding_box_mm": {
+      "xmin": -1.24344978758e-13,
+      "xmax": 180.0,
+      "ymin": -50.0,
+      "ymax": 50.0,
+      "zmin": -7.771561172376e-14,
+      "zmax": 160.0
+    },
+    "wall_hole_centres_yz_mm": [
+      [
+        -35.0,
+        25.0
+      ],
+      [
+        -35.0,
+        135.0
+      ],
+      [
+        35.0,
+        25.0
+      ],
+      [
+        35.0,
+        135.0
+      ]
+    ],
+    "equipment_hole_centres_xy_mm": [
+      [
+        118.0,
+        -25.0
+      ],
+      [
+        118.0,
+        25.0
+      ],
+      [
+        168.0,
+        -25.0
+      ],
+      [
+        168.0,
+        25.0
+      ]
+    ],
+    "hole_centres_preserved": true
+  },
+  "outputs": {
+    "native_fcstd": "C:\\Projects\\WB-0\\cad\\WB0_ParametricAssembly.FCStd",
+    "step_assembly": "C:\\Projects\\WB-0\\exports\\WB0_Assembly.step",
+    "geometry_report": "C:\\Projects\\WB-0\\verification\\wb0_phase3_geometry_report.json",
+    "screenshot": "C:\\Projects\\WB-0\\exports\\wb0_phase3_assembly_isometric.png",
+    "screenshots": {
+      "isometric": "C:\\Projects\\WB-0\\exports\\wb0_phase3_assembly_isometric.png",
+      "front": "C:\\Projects\\WB-0\\exports\\wb0_phase3_assembly_front.png",
+      "top": "C:\\Projects\\WB-0\\exports\\wb0_phase3_assembly_top.png",
+      "underside": "C:\\Projects\\WB-0\\exports\\wb0_phase3_assembly_underside.png"
+    },
+    "parameter_json": "C:\\Projects\\WB-0\\cad\\wb0_phase3_parameters.json",
+    "generator_script": "C:\\Projects\\WB-0\\cad\\wb0_phase3_assembly.py"
+  },
+  "screenshot_created": true,
+  "editability": "Four PartDesign bodies contain editable sketches and Pad/Pocket features. The PARAMETERS block in the generator is the dimensional source of truth; change it and rerun the macro to regenerate. Feature sketches are not fully dimension-driven by a linked spreadsheet.",
+  "assumptions": [
+    "100 mm width is provisional",
+    "gusset profile and placement are provisional",
+    "hole diameters/patterns are provisional",
+    "equipment interface is not based on an actual enclosure drawing",
+    "components meet at idealized faces; no physical fasteners, joint design, tolerances, or manufacturing details are represented; Assembly fixed joints only constrain CAD placement",
+    "geometry validation is not structural verification"
+  ]
+}

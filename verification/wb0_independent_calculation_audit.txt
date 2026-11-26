@@ -1,0 +1,87 @@
+WB-0 INDEPENDENT CALCULATION AUDIT
+Status: educational analytical audit only; no certification or fabrication approval.
+Method: separate Python implementation; does not import or call the project calculation script. Project result JSON is used only for comparison.
+
+A. INDEPENDENT RESULTS
+Load: 15 kg x 9.80665 m/s^2 = 147.09975 N service; x 2.0 = 294.19950 N study load.
+Using rounded g=9.81 gives 294.300 N; difference from exact-g study load is 0.101 N (0.0342%). Thus 294.3 N comes from rounded gravity, while 294.20 N uses 9.80665.
+Wall datum moment: 26.47796 N m service; 52.95591 N m study.
+Arm root at X=8 mm: lever=172 mm; study moment=50.60231 N m.
+Rectangular arm: I=4266.66667 mm^4; S=1066.66667 mm^3; A=800.000 mm^2.
+Nominal arm stress: bending=47.43967 MPa; average shear=0.36775 MPa; peak rectangular-beam shear=0.55162 MPa.
+Deflection: service=0.84873 mm; study load=1.69745 mm (Euler-Bernoulli cantilever, point load at tip, constant E/I).
+Hole sections: net width 87.000 mm, I=3712.000 mm^4, S=928.000 mm^3.
+  x=118 mm: M=18.24037 N m; nominal net-section bending stress=19.65557 MPa.
+  x=168 mm: M=3.53039 N m; nominal net-section bending stress=3.80430 MPa.
+Four-fastener idealization: row couple=481.41736 N; upper tension=240.70868 N each; direct shear=73.54988 N each; vector resultant per upper fastener=251.69476 N (not a capacity check).
+Pointwise simple-beam von Mises maximum=47.43967 MPa; typical yield/screen ratio=5.81792.
+The project combines maximum bending stress and maximum shear from different fibres into one scalar expression. The maxima do not occur at the same point in a rectangular section; a pointwise elementary beam check gives outer-fibre VM=47.43967 MPa and neutral-axis VM=0.95544 MPa, so the maximum remains bending-controlled.
+
+B. COMPARISON AGAINST PROJECT RESULTS
+All directly comparable rounded results were reproduced within stated reporting precision:
+  service load N: independent 147.099750; project 147.100000; delta -0.000250; MATCH
+  study load N: independent 294.199500; project 294.200000; delta -0.000500; MATCH
+  study wall moment Nm: independent 52.955910; project 52.956000; delta -0.000090; MATCH
+  study root moment Nm: independent 50.602314; project 50.602000; delta +0.000314; MATCH
+  arm I mm4: independent 4266.666667; project 4266.670000; delta -0.003333; MATCH
+  arm S mm3: independent 1066.666667; project 1066.670000; delta -0.003333; MATCH
+  arm bending MPa: independent 47.439669; project 47.440000; delta -0.000331; MATCH
+  average shear MPa: independent 0.367749; project 0.368000; delta -0.000251; MATCH
+  maximum shear MPa: independent 0.551624; project 0.552000; delta -0.000376; MATCH
+  service deflection mm: independent 0.848727; project 0.849000; delta -0.000273; MATCH
+  study deflection mm: independent 1.697454; project 1.697000; delta +0.000454; MATCH
+  project-formula combined stress MPa: independent 47.449290; project 47.449000; delta +0.000290; MATCH
+  project-formula yield/stress ratio: independent 5.816736; project 5.817000; delta -0.000264; MATCH
+  hole x=118 nominal MPa: independent 19.655570; project 19.656000; delta -0.000430; MATCH
+  hole x=168 nominal MPa: independent 3.804304; project 3.804000; delta +0.000304; MATCH
+  fastener row couple N: independent 481.417364; project 481.420000; delta -0.002636; MATCH
+  upper tension each N: independent 240.708682; project 240.710000; delta -0.001318; MATCH
+  direct shear each N: independent 73.549875; project 73.550000; delta -0.000125; MATCH
+  geometry wall_hole_minimum_side_edge_mm: independent 10.500000; project 10.500000; delta +0.000000; MATCH
+  geometry wall_hole_minimum_vertical_edge_mm: independent 20.500000; project 20.500000; delta +0.000000; MATCH
+  geometry wall_hole_vertical_row_spacing_mm: independent 110.000000; project 110.000000; delta +0.000000; MATCH
+  geometry equipment_hole_side_edge_mm: independent 21.750000; project 21.750000; delta +0.000000; MATCH
+  geometry equipment_hole_tip_edge_mm: independent 8.750000; project 8.750000; delta +0.000000; MATCH
+  geometry equipment_hole_root_edge_mm: independent 106.750000; project 106.750000; delta +0.000000; MATCH
+Geometry-only clearances/edge margins, independently recomputed (not capacity checks):
+  wall_hole_minimum_side_edge_mm=10.500 mm
+  wall_hole_minimum_vertical_edge_mm=20.500 mm
+  wall_hole_vertical_row_spacing_mm=110.000 mm
+  equipment_hole_side_edge_mm=21.750 mm
+  equipment_hole_tip_edge_mm=8.750 mm
+  equipment_hole_root_edge_mm=106.750 mm
+
+C. DISCREPANCIES / ENGINEERING FINDINGS
+1. 294.3 N versus 294.20 N is explained by g=9.81 versus 9.80665 m/s^2; not a substantive inconsistency. Keep one declared precision/basis.
+2. Wall datum moment (52.956 N m) is not the isolated arm-root moment (50.6024 N m). Root at X=8 mm is the relevant root section for the cantilever arm model; wall datum moment belongs to wall/plate transfer. Do not call the arm-root result the whole-bracket critical stress.
+3. Section property, stress, shear and deflection arithmetic is reproduced. The simple beam ignores gusset load sharing/stiffening and junction stress; whether it is conservative is unknown.
+4. Hole net width=87 mm is consistent with removing two 6.5 mm through-thickness strips at each longitudinal hole station in the idealized cross-section, but it is a nominal section estimate only. It omits notch concentration, finite hole-edge load transfer, bearing, tear-out, local 3D stress and contact.
+5. The reported combination sqrt(sigma_b^2+3*tau_max^2) combines bending and shear maxima at different section locations. It is slightly conservative numerically here but is not pointwise stress; report the pointwise envelope instead.
+6. Fastener equal shear/couple calculations are arithmetically sound under stated rigid symmetric idealization. Actual shares and tension depend on plate/anchor/wall stiffness, contact, clearance, installation and prying. Out-of-plane eccentricity in Y and lateral/torsional loads are absent.
+7. The 5.817 value reproduces to rounding. It is typical yield stress / simplified elastic screening stress only. It does not establish design safety factor, allowable capacity, certified reserve, fatigue life, joint/anchor capacity, or code compliance.
+8. Material values (276 MPa yield, 68.9 GPa E) are identified as typical reference values, not unsupported inventions. They are unsupported as guaranteed design properties for the unspecified billet/product form, thickness, orientation and supply condition; certificates/minimums and a chosen design basis are missing.
+
+D. ASSUMPTIONS / INPUTS REQUIRING REVISION OR CONFIRMATION
+Confirm total supported mass and centre of gravity including accessories; dynamic/lateral/impact/vibration/seismic loads; load duration and duty cycle; exact load coordinates/eccentricity; actual mating interface; product form/temper and certified properties; design standard and load/material factors; wall substrate, anchors, embedment, installation and effective lever arm; contact/washer geometry and stiffness; manufacturing process, radii, tolerances, surface condition and inspection; serviceability limits; bracket self-weight; temperature/corrosion and dissimilar-metal exposure.
+E. SENSITIVITY (ONE VARIABLE AT A TIME; ILLUSTRATIVE, NOT REQUIREMENTS)
+Mass variation:
+  mass_kg=12, study_load_N=235.36, root_moment_Nm=40.482, root_bending_stress_MPa=37.952, study_tip_deflection_mm=1.358
+  mass_kg=15, study_load_N=294.2, root_moment_Nm=50.602, root_bending_stress_MPa=47.44, study_tip_deflection_mm=1.6975
+  mass_kg=18, study_load_N=353.04, root_moment_Nm=60.723, root_bending_stress_MPa=56.928, study_tip_deflection_mm=2.0369
+Wall projection variation:
+  projection_mm=150, root_span_mm=142, wall_datum_moment_Nm=44.13, root_moment_Nm=41.776, root_bending_stress_MPa=39.165, study_tip_deflection_mm=0.95516
+  projection_mm=180, root_span_mm=172, wall_datum_moment_Nm=52.956, root_moment_Nm=50.602, root_bending_stress_MPa=47.44, study_tip_deflection_mm=1.6975
+  projection_mm=210, root_span_mm=202, wall_datum_moment_Nm=61.782, root_moment_Nm=59.428, root_bending_stress_MPa=55.714, study_tip_deflection_mm=2.7496
+Arm thickness variation:
+  thickness_mm=6, I_mm4=1800, S_mm3=600, root_bending_stress_MPa=84.337, average_shear_MPa=0.49033, max_rectangular_shear_MPa=0.7355, study_tip_deflection_mm=4.0236
+  thickness_mm=8, I_mm4=4266.7, S_mm3=1066.7, root_bending_stress_MPa=47.44, average_shear_MPa=0.36775, max_rectangular_shear_MPa=0.55162, study_tip_deflection_mm=1.6975
+  thickness_mm=10, I_mm4=8333.3, S_mm3=1666.7, root_bending_stress_MPa=30.361, average_shear_MPa=0.2942, max_rectangular_shear_MPa=0.4413, study_tip_deflection_mm=0.8691
+
+F. RECOMMENDED CORRECTIONS
+1. Preserve the unit-explicit load basis and distinguish wall datum from arm-root moment throughout reports.
+2. Replace the mixed-location combined stress with pointwise stress reporting; state beam limitations explicitly.
+3. Treat the root and hole-section numbers as nominal screening only; evaluate the actual gusseted 3D load path, local transitions, plate bending and attachment flexibility using a justified method.
+4. Define actual service loads/CG and required design standard, product form, certified material minimums, wall/anchor system, and serviceability criteria before any capacity conclusion.
+5. Do not use 5.817 as a safety factor. No certification, physical testing, FEA, or fabrication approval is established by this audit.
+
+Sensitivity perturbations used: mass 12/15/18 kg; projection 150/180/210 mm; arm thickness 6/8/10 mm, each varied alone with all other baseline inputs held fixed. Thickness sensitivity recomputes I and S while holding the arm root at X=8 mm (172 mm span); hole and connection checks are not recomputed as capacity checks.

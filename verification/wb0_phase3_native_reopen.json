@@ -1,0 +1,54 @@
+{
+  "status": "native_fcstd_reopen_checked",
+  "document": "C:\\Projects\\WB-0\\cad\\WB0_ParametricAssembly.FCStd",
+  "assembly_count": 1,
+  "component_body_count": 4,
+  "link_count": 4,
+  "fixed_joint_count": 3,
+  "grounded_joint_count": 1,
+  "sketch_count": 6,
+  "pad_count": 4,
+  "pocket_count": 2,
+  "components": [
+    {
+      "name": "Vertical mounting backplate",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 125964.24796047407
+    },
+    {
+      "name": "Horizontal support arm",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 136538.1416830866
+    },
+    {
+      "name": "Reinforcing gusset 1",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34048.00000000001
+    },
+    {
+      "name": "Reinforcing gusset 2",
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 34048.000000000015
+    }
+  ],
+  "solver_return": "0",
+  "checks": {
+    "one_assembly_object": true,
+    "four_component_bodies": true,
+    "four_assembly_links": true,
+    "three_fixed_joints": true,
+    "grounded_backplate": true,
+    "feature_tree_present": true,
+    "valid_MountingBackplate": true,
+    "valid_SupportArm": true,
+    "valid_ReinforcingGusset1": true,
+    "valid_ReinforcingGusset2": true,
+    "assembly_solver_returns_zero": true
+  },
+  "all_checks_passed": true,
+  "scope": "Native document load and geometry structure only; not structural validation."
+}
